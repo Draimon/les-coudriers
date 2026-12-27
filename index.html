@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noimageindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maquette Les Coudriers</title>
+<meta name="claude:search" content="Maquette cliquable du site d'un gîte de montagne : photos, calendrier de disponibilités, demande de réservation et espace propriétaire pour accepter les demandes, gérer le calendrier, les photos, les tarifs et les textes, assistant du voyageur et carnet de remarques à copier. Site en français, allemand et anglais. Fond crème, vert olive et doré, d'après le logo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fdf8ee,#181c11);--card:light-dark(#fff,#222818);--ink:light-dark(#2b3219,#f1ecdd);--soft:light-dark(#5f6549,#b9bb9f);--line:light-dark(#e2d9c3,#3c4429);--olive:#3f4a26;--gold:light-dark(#8f6413,#dcae55);--btn:light-dark(#3f4a26,#dcae55);--btnink:light-dark(#fff,#1c200f);--sel:light-dark(#e9dfc2,#4a5230);--warn:light-dark(#9a3412,#ffb08a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,60px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:21px}
+p{margin:0;max-width:66ch}img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);padding:8px 16px;font-weight:600}
+button.main,a.main{background:var(--btn);color:var(--btnink);border:0}
+a.main{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input,select,textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:9px 12px}
+label{display:grid;gap:5px;font-weight:600;font-size:15px}
+small,.s{color:var(--soft);font-size:14px;font-weight:400}
+[hidden]{display:none!important}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#demo{background:var(--olive);color:#fff;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;padding:8px 16px;font-size:14px}
+#demo div{display:flex;border:1px solid #ffffff66;border-radius:8px;overflow:hidden}
+#demo button{padding:8px 12px;border:0;border-radius:0;background:none;color:#fff;font-size:15px}
+#demo button[aria-pressed=true]{background:#fff;color:#2b3219}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;font:24px/1 Marcellus,Georgia,serif;margin-right:auto;color:inherit;text-decoration:none;white-space:nowrap}.brand img{width:58px}
+nav{display:flex;gap:20px}nav a{color:inherit;text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline}
+@media(max-width:820px){nav{display:none}}
+#hero{position:relative;min-height:min(78vh,720px);display:grid;align-items:end;color:#fff;isolation:isolate}
+#hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+#hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#1a1f0c22 20%,#1a1f0ce0)}
+#hero .in{width:100%;display:grid;gap:18px;justify-items:start}#hero p{font-size:19px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.stack{display:grid;gap:18px;align-content:start}
+.logo{width:min(400px,86%);margin:auto}
+:root[data-theme=dark] .logo,:root[data-theme=dark] .brand img{filter:brightness(1.7)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.logo,.brand img){filter:brightness(1.7)}}
+.eq{list-style:none;margin:0;padding:0;columns:2;column-gap:28px}.eq li{padding:9px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+#gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,16px) 10px}
+#gal figure{margin:0;flex:0 0 min(620px,84vw);scroll-snap-align:center}#gal img{width:100%;aspect-ratio:8/5;object-fit:cover;border-radius:10px}#gal figcaption{padding-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row.sp{justify-content:space-between}
+.olive{background:var(--olive);color:#fff}.olive small,.olive .s{color:#dfe0c9}
+.book{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:start}
+.panel{background:var(--card);color:var(--ink);border-radius:14px;padding:clamp(16px,2.4vw,28px);border:1px solid var(--line)}
+.panel small,.panel .s{color:var(--soft)}
+.cals{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px 0;text-align:center}.cal b{grid-column:1/-1;text-align:left;padding-bottom:6px;font:21px Marcellus,serif}
+.cal i{font-style:normal;font-size:13px;color:var(--soft)}
+.cal button{border:0;padding:0;min-height:46px;background:none;border-radius:6px;font-weight:500;line-height:1.15}
+.cal button span{display:block;font-size:13px;color:var(--soft);font-weight:400}
+.cal button:not(:disabled):hover{background:var(--sel)}
+.cal .off{text-decoration:line-through}.cal .in-r{background:var(--sel);border-radius:0}.cal .end{background:var(--btn);color:var(--btnink)}.cal .end span{color:inherit}
+@media(max-width:900px){.two,.book{grid-template-columns:1fr}}@media(max-width:640px){.cals{grid-template-columns:1fr}.cals .cal+.cal{display:none}.eq{columns:1}}
+dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:7px 14px}dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}dl .t{font-weight:700;border-top:1px solid var(--line);padding-top:9px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.steps div{border-top:2px solid var(--gold);padding-top:14px;display:grid;gap:6px;align-content:start}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+footer{padding:36px max(5vw,16px);border-top:1px solid var(--line)}
+#lang{width:auto;padding:6px 8px}@media(max-width:480px){.brand img{display:none}header .in{gap:10px}}
+.facts{display:flex;flex-wrap:wrap;gap:6px 26px;font-weight:600;font-size:18px}
+#sejour,#dossier{padding:32px max(4vw,16px) 100px}#chat{display:grid;gap:10px;align-content:end;min-height:280px;max-height:52vh;overflow-y:auto}#chat p{padding:10px 14px;border-radius:14px;max-width:86%;justify-self:start;background:var(--sel)}#chat .me{justify-self:end;background:var(--btn);color:var(--btnink)}
+#rbtn{position:fixed;right:16px;bottom:16px;z-index:8;background:#a8481f;color:#fff;border:2px solid #fff;border-radius:99px;box-shadow:0 3px 14px #0006}
+#rem{position:fixed;right:16px;bottom:74px;z-index:8;width:min(400px,calc(100vw - 32px));max-height:min(74vh,640px);overflow:auto;box-shadow:0 8px 40px #0007;gap:12px}
+#rem ol{margin:0;padding-left:22px;display:grid;gap:8px}#rem li button{min-height:32px;padding:2px 10px;font-size:14px}
+/* gestion */
+#gestion{padding:24px max(4vw,16px) 80px}#gestion>.in{display:grid;gap:22px;max-width:1080px}
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--line);padding:3px 3px 0}.tabs button{flex:none;border:0;background:none;border-radius:8px 8px 0 0;border-bottom:3px solid transparent}.tabs [aria-selected=true]{border-color:var(--gold);background:var(--sel)}
+.req{display:grid;gap:14px}.tag{font-size:14px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--sel)}
+.k{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:center;min-height:44px;font-weight:500}.k input{min-height:0;width:22px;height:22px;accent-color:#6c7a3c}
+.g3{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
+.ph{display:grid;gap:8px}.ph img{aspect-ratio:8/5;object-fit:cover;border-radius:10px;width:100%}.ph button{padding:6px 12px}
+.d{border-radius:5px;min-height:46px;display:grid;place-content:center;font-size:15px;margin:0 1px;border:1px solid transparent;width:auto}
+.cal button.d{border-radius:5px}
+.site{background:#dfe4bf!important;color:#2b3219}.airbnb{background:#f6c9c4!important;color:#4d1410}.booking{background:#c5d8f3!important;color:#0f2c55}.perso{background:#d8d2c4!important;color:#3a3426}.attente{border:2px dashed var(--gold)!important}
+.lg span{padding:4px 10px;border-radius:5px;font-size:14px;font-weight:500}
+#toast{position:fixed;left:50%;bottom:20px;translate:-50% 0;background:#2b3219;color:#fff;padding:12px 18px;border-radius:10px;z-index:9;width:max-content;max-width:92vw;border:1px solid #ffffff44}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div id="demo"><span>Maquette : tarifs, réservations et coordonnées sont des exemples</span><div><button data-v="site" id="v-site">Site voyageurs</button><button data-v="sejour" id="v-sejour">Page du voyageur</button><button data-v="gestion" id="v-gestion">Espace propriétaire</button></div></div>
+
+<div id="site">
+<header><div class="in"><a class="brand" href="#top"><img src="img/branche.png" alt="">Les Coudriers</a>
+<nav><a href="#gite" data-i="n1"></a><a href="#photos" data-i="n2"></a><a href="#autour" data-i="n3"></a><a href="#contact" data-i="n4"></a></nav><select id="lang" aria-label="Langue"><option value="fr">FR</option><option value="de">DE</option><option value="en">EN</option></select><a class="main" href="#reserver" data-i="res"></a></div></header>
+<section id="hero" class="band"><img id="heroimg" alt=""><div class="in" id="top"><h1 id="t-titre"></h1><p id="t-accroche"></p><div class="facts"><span data-i="f1"></span><span data-i="f2"></span><span id="ouv"></span></div><a class="main" href="#reserver" data-i="dispo"></a></div></section>
+<section id="gite" class="band"><div class="in two"><img class="logo" src="img/logo.png" alt="Logo Les Coudriers, Cornimont, Hautes Vosges"><div class="stack"><h2 data-i="h1"></h2><p id="t-desc"></p>
+<ul class="eq" id="eq"></ul></div></div></section>
+<section id="photos"><div class="in row sp" style="padding:0 max(5vw,16px) 18px"><h2 data-i="h2"></h2><div class="row"><button id="g-prev" aria-label="Photo précédente">←</button><button id="g-next" aria-label="Photo suivante">→</button></div></div><div id="gal" tabindex="0" aria-label="Galerie de photos"></div></section>
+<section id="reserver" class="band olive" style="margin-top:clamp(40px,6vw,88px)"><div class="in stack"><h2 data-i="h3"></h2><p data-i="p3"></p>
+<div class="book"><div class="panel"><div class="row sp" style="margin-bottom:12px"><button id="m-prev" aria-label="Mois précédent">←</button><small id="hint"></small><button id="m-next" aria-label="Mois suivant">→</button></div><div class="cals" id="cals"></div></div>
+<div class="panel stack" id="resume"></div></div></div></section>
+<section class="band"><div class="in steps" id="steps"></div></section>
+<section id="hotes" class="band" style="background:var(--sel);margin-bottom:clamp(40px,6vw,88px)"><div class="in row" style="gap:clamp(20px,4vw,56px)"><img src="img/branche.png" alt="" style="width:min(220px,50vw)"><div class="stack" style="flex:1 1 320px"><h2 data-i="ho"></h2><p data-i="hp"></p></div></div></section>
+<section id="autour" class="band" style="padding-top:0"><div class="in two"><img src="img/vers-terrasse.jpg" alt="Vue de l’entrée vers la cuisine et la terrasse" style="border-radius:12px"><div class="stack"><h2 data-i="h4"></h2><dl id="aut" style="grid-template-columns:auto 1fr;gap:12px 22px"></dl></div></div></section>
+<footer id="contact"><div class="in row sp" style="gap:24px"><div class="stack" style="gap:4px"><h3>Les Coudriers</h3><span>Cornimont, Hautes Vosges</span><span>contact@lescoudriers.fr · 03 53 01 01 23</span></div><small>Photos provisoires : annonce Optimhome.<br>À remplacer par celles des propriétaires.</small></div></footer>
+</div>
+
+<main id="sejour" hidden><div class="in stack"><h1 style="font-size:36px">Bienvenue aux Coudriers</h1><p>Page personnelle envoyée par mail au voyageur après sa réservation, active autour de son séjour.</p><div class="two" style="align-items:start"><div class="panel stack"><h3>Une question sur place ?</h3><div id="chat" aria-live="polite"></div><div class="row" id="sugg"></div><form id="ask" class="row" style="flex-wrap:nowrap"><input id="q" aria-label="Votre question" placeholder="Votre question" autocomplete="off"><button class="main">Envoyer</button></form><small>Réponses simulées par mots-clés. Le vrai assistant comprendra les questions libres et répondra dans la langue du voyageur.</small></div><div class="panel stack"><h3>Votre séjour en bref</h3><dl id="bref" style="grid-template-columns:auto 1fr;gap:12px 20px"></dl></div></div></div></main>
+<main id="gestion" hidden><div class="in"><div class="row sp"><h1 style="font-size:34px">Bonjour Pauline et Pierre</h1><button id="reset">Remettre la démo à zéro</button></div><div class="tabs" role="tablist" id="tabs"></div><div id="vue"></div></div></main>
+<button id="rbtn" aria-expanded="false">Remarques</button>
+<aside id="rem" class="panel stack" hidden><h3>Vos remarques</h3><p class="s">Notez tout ce que vous voulez changer. À la fin, copiez la liste et envoyez-la en une fois.</p><label>Où ?<select id="rwhere"></select></label><label>Remarque<textarea id="rtxt" rows="3"></textarea></label><button class="main" id="radd">Ajouter</button><ol id="rlist"></ol><button id="rcopy">Copier toutes les remarques</button><textarea id="rall" rows="5" readonly hidden aria-label="Remarques à copier"></textarea><small>Elles restent dans ce navigateur : gardez le même appareil et évitez la navigation privée.</small></aside>
+<div id="toast" role="status" hidden></div>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const p2=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),dt=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)};
+const add=(s,n)=>{const d=dt(s);d.setDate(d.getDate()+n);return iso(d)},today=iso(new Date()),nights=(a,b)=>Math.round((dt(b)-dt(a))/864e5);
+const eur=n=>n.toLocaleString('fr-FR')+' €',loc=()=>S&&view=='site'?{fr:'fr-FR',de:'de-DE',en:'en-GB'}[S.lang]:'fr-FR',fd=s=>dt(s).toLocaleDateString(loc(),{weekday:'short',day:'numeric',month:'short'});
+const SRC={site:'Site',airbnb:'Airbnb',booking:'Booking',perso:'Bloqué par vous'};
+const OPEN0='2027-06-01',b0=add(today,7)>OPEN0?add(today,7):OPEN0;let view='site';
+const init=()=>({lang:'fr',open:OPEN0,res:[
+ {id:1,from:add(b0,5),to:add(b0,9),src:'airbnb',name:'Réservation Airbnb',ok:1},
+ {id:2,from:add(b0,14),to:add(b0,17),src:'booking',name:'Réservation Booking',ok:1},
+ {id:3,from:add(b0,24),to:add(b0,28),src:'site',name:'Camille Exemple',ok:0,pers:6,msg:'Bonjour, nous venons en famille avec deux enfants. Est-il possible d’arriver vers 18 h ?'},
+ {id:4,from:add(b0,34),to:add(b0,37),src:'perso',name:'Travaux',ok:1}],
+ prix:{base:180,we:220,haute:260,menage:80,min:2,max:10},absent:false,
+ txt:{fr:{titre:'Votre chalet au cœur des Vosges',accroche:'Un grand gîte chaleureux à Cornimont, pour se retrouver en famille ou entre amis.',desc:'On entre par un vaste hall, on passe à table face aux sommets et on finit la soirée devant la cheminée. La cuisine s’ouvre sur la salle à manger et, dès les beaux jours, sur la terrasse.'},
+ de:{titre:'Ihr Chalet im Herzen der Vogesen',accroche:'Ein großes, gemütliches Ferienhaus in Cornimont für Familie und Freunde.',desc:'Durch die große Diele geht es an den Esstisch mit Blick auf die Berge, und der Abend endet vor dem Kamin. Die Küche öffnet sich zum Esszimmer und bei schönem Wetter zur Terrasse.'},
+ en:{titre:'Your chalet in the heart of the Vosges',accroche:'A large, welcoming holiday home in Cornimont for family and friends.',desc:'Step through the wide hall, sit down to dinner facing the mountains and end the evening by the fire. The kitchen opens onto the dining room and, on fine days, the terrace.'}},
+ fiche:{wifi:'Réseau « Coudriers », code « exemple-1234 »',adresse:'Adresse exacte à compléter, 88310 Cornimont',cles:'Boîte à clés à droite de la porte d’entrée, code envoyé la veille',horaires:'Arrivée dès 16 h, départ avant 10 h',parking:'Devant la maison',chauffage:'Vannes sur chaque radiateur, laisser sur 2 au départ',cheminee:'Mode d’emploi à compléter par les propriétaires',poubelles:'Jour de collecte et tri à compléter',urgence:'Propriétaires : 03 53 01 01 23. Urgences : 112'},
+ photos:[['sejour-vue','La salle à manger et sa vue'],['salon-feu','Le salon'],['cheminee','La cheminée'],['cuisine','La cuisine'],['bar','Le bar de la cuisine'],['salon-haut','Le salon vu de la mezzanine'],['table-haut','La grande table'],['entree-cerf','L’entrée'],['entree-haut','Le hall vu d’en haut']].map(([s,c])=>({src:'img/'+s+'.jpg',c})),
+ pers:4,nom:'',mail:'',msg:''});
+const KEY='coudriers-maquette-2';let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch{}S=S||init();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const I={
+fr:{ho:'Pauline et Pierre vous accueillent',hp:'Bienvenue chez nous ! Nous répondons nous-mêmes à chaque demande et restons joignables pendant votre séjour. Une question avant de réserver ? Écrivez-nous.',n1:'Le gîte',n2:'Photos',n3:'Autour',n4:'Contact',res:'Réserver',dispo:'Voir les disponibilités',f1:'10 couchages',f2:'5 chambres',ouv:'Ouverture prévue en',h1:'Du bois, un feu et la montagne à la fenêtre',h2:'Visite en photos',h3:'Choisissez vos dates',p3:'Réservez en direct avec les propriétaires. Le séjour est payé en une fois, et votre carte n’est débitée que lorsqu’ils acceptent votre demande.',h4:'Au cœur des Hautes Vosges',
+ eq:['5 chambres, 10 couchages','Salon avec cheminée','Grande table en bois','Cuisine ouverte équipée','Bar et machine à café','Cave à vin','Terrasse avec table','Vue sur les sommets'],
+ steps:[['Vous demandez','Dates, nombre de personnes et carte bancaire, en deux minutes.'],['Nous confirmons','Réponse sous 48 heures. Sans réponse, la demande s’annule et rien n’est débité.'],['Vous arrivez','L’adresse, les consignes d’entrée et votre assistant de séjour arrivent par mail.']],
+ aut:[['L’hiver','Ski et luge à La Bresse et à Ventron, raquettes en forêt'],['L’été','Randonnées, vélo sur la voie verte, lacs de montagne'],['À table','Fermes-auberges, munster et tarte aux myrtilles'],['En balade','Gérardmer, le Hohneck et la route des Crêtes']],
+ dep:'Choisissez la date de départ',hint:'Prix par nuit, # nuits minimum',occ:'occupé',pause:'<h3>Réservations en pause</h3><p>Les propriétaires sont absents quelques jours. Les demandes rouvrent à leur retour.</p>',parti:'<h3>Votre demande est partie</h3><p>Les propriétaires répondent sous 48 heures. Rien n’est débité d’ici là.</p>',again:'Faire une autre demande',sej:'Votre séjour',clic:'Cliquez sur votre jour d’arrivée, puis sur votre jour de départ.',court:'Séjour trop court',nuits:'nuits',men:'Ménage',taxe:'Taxe de séjour en supplément. Paiement complet à l’acceptation.',voy:'Voyageurs',nom:'Nom',env:'Envoyer ma demande'},
+de:{ho:'Pauline und Pierre heißen Sie willkommen',hp:'Herzlich willkommen! Wir beantworten jede Anfrage persönlich und sind während Ihres Aufenthalts erreichbar. Fragen vor der Buchung? Schreiben Sie uns.',n1:'Das Haus',n2:'Fotos',n3:'Umgebung',n4:'Kontakt',res:'Buchen',dispo:'Verfügbarkeit ansehen',f1:'10 Schlafplätze',f2:'5 Schlafzimmer',ouv:'Eröffnung geplant im',h1:'Holz, Kaminfeuer und Berge vor dem Fenster',h2:'Rundgang in Bildern',h3:'Wählen Sie Ihre Daten',p3:'Buchen Sie direkt bei den Eigentümern. Der Aufenthalt wird in einer Zahlung beglichen, und Ihre Karte wird erst belastet, wenn sie Ihre Anfrage annehmen.',h4:'Mitten in den Hochvogesen',
+ eq:['5 Schlafzimmer, 10 Schlafplätze','Wohnzimmer mit Kamin','Großer Holztisch','Offene, ausgestattete Küche','Bar und Kaffeemaschine','Weinkühlschrank','Terrasse mit Tisch','Blick auf die Berge'],
+ steps:[['Sie fragen an','Daten, Personenzahl und Karte, in zwei Minuten.'],['Wir bestätigen','Antwort innerhalb von 48 Stunden. Ohne Antwort verfällt die Anfrage und nichts wird belastet.'],['Sie reisen an','Adresse, Hinweise zum Einlass und Ihr Aufenthaltsassistent kommen per E-Mail.']],
+ aut:[['Winter','Ski und Rodeln in La Bresse und Ventron, Schneeschuhtouren'],['Sommer','Wandern, Radfahren auf der Voie verte, Bergseen'],['Genuss','Berggasthöfe, Munsterkäse und Heidelbeerkuchen'],['Ausflüge','Gérardmer, Hohneck und die Vogesenkammstraße']],
+ dep:'Wählen Sie das Abreisedatum',hint:'Preis pro Nacht, mindestens # Nächte',occ:'belegt',pause:'<h3>Buchungen pausiert</h3><p>Die Eigentümer sind einige Tage abwesend.</p>',parti:'<h3>Ihre Anfrage ist unterwegs</h3><p>Die Eigentümer antworten innerhalb von 48 Stunden. Bis dahin wird nichts belastet.</p>',again:'Weitere Anfrage stellen',sej:'Ihr Aufenthalt',clic:'Klicken Sie auf den Anreisetag und dann auf den Abreisetag.',court:'Aufenthalt zu kurz',nuits:'Nächte',men:'Reinigung',taxe:'Zuzüglich Kurtaxe. Volle Zahlung bei Annahme.',voy:'Gäste',nom:'Name',env:'Anfrage senden'},
+en:{ho:'Pauline and Pierre welcome you',hp:'Welcome! We answer every request ourselves and can be reached throughout your stay. A question before booking? Write to us.',n1:'The house',n2:'Photos',n3:'Nearby',n4:'Contact',res:'Book',dispo:'See availability',f1:'Sleeps 10',f2:'5 bedrooms',ouv:'Opening planned for',h1:'Timber, a fire and mountains at the window',h2:'Photo tour',h3:'Choose your dates',p3:'Book directly with the owners. You pay for the stay in full, and your card is only charged once they accept your request.',h4:'In the heart of the High Vosges',
+ eq:['5 bedrooms, sleeps 10','Living room with fireplace','Large wooden table','Open, fitted kitchen','Bar and coffee machine','Wine fridge','Terrace with table','Mountain views'],
+ steps:[['You ask','Dates, number of guests and card, in two minutes.'],['We confirm','A reply within 48 hours. Without one, the request lapses and nothing is charged.'],['You arrive','The address, entry instructions and your stay assistant come by email.']],
+ aut:[['Winter','Skiing and sledging in La Bresse and Ventron, snowshoeing'],['Summer','Hiking, cycling on the greenway, mountain lakes'],['Food','Mountain farm inns, Munster cheese and bilberry tart'],['Days out','Gérardmer, the Hohneck and the Route des Crêtes']],
+ dep:'Choose your departure date',hint:'Price per night, # nights minimum',occ:'taken',pause:'<h3>Bookings paused</h3><p>The owners are away for a few days.</p>',parti:'<h3>Your request is on its way</h3><p>The owners reply within 48 hours. Nothing is charged until then.</p>',again:'Make another request',sej:'Your stay',clic:'Click your arrival day, then your departure day.',court:'Stay too short',nuits:'nights',men:'Cleaning',taxe:'Tourist tax not included. Full payment on acceptance.',voy:'Guests',nom:'Name',env:'Send my request'}};
+const tr=k=>I[S.lang][k];
+const CAP={'La salle à manger et sa vue':['Esszimmer mit Aussicht','The dining room and its view'],'Le salon':['Wohnzimmer','The living room'],'La cheminée':['Kamin','The fireplace'],'La cuisine':['Küche','The kitchen'],'Le bar de la cuisine':['Küchenbar','The kitchen bar'],'Le salon vu de la mezzanine':['Wohnzimmer von der Galerie aus','The living room from the mezzanine'],'La grande table':['Der große Tisch','The large table'],'L’entrée':['Eingang','The entrance'],'Le hall vu d’en haut':['Diele von oben','The hall from above']};
+const cap=c=>S.lang=='fr'?c:CAP[c]?.[S.lang=='de'?0:1]||c;
+const FI={wifi:['Wi-Fi',/wi-?fi|internet|r[ée]seau|mot de passe/i],adresse:['Adresse',/adresse|trouve|itin[ée]raire|route|\bo[uù]\b.*(maison|g[iî]te)|gps/i],cles:['Clés',/cl[ée]|entrer|porte|bo[iî]te/i],horaires:['Horaires',/heure|arriv|d[ée]part|partir|horaire/i],parking:['Parking',/park|gar[ée]|voiture/i],chauffage:['Chauffage',/chauff|froid|radiateur|temp[ée]rature/i],cheminee:['Cheminée',/chemin[ée]e|\bfeu\b|b[uû]che/i],poubelles:['Poubelles',/poubelle|d[ée]chet|tri\b/i],urgence:['Contact et urgences',/urgen|t[ée]l[ée]phone|appeler|propri[ée]taire|m[ée]decin|panne|contact/i]};
+let chat=[];
+const answer=q=>{const k=Object.keys(FI).filter(k=>FI[k][1].test(q));return k.length?k.slice(0,2).map(x=>FI[x][0]+' : '+S.fiche[x]).join('\n'):'Je n’ai pas cette information. Le plus sûr est de joindre les propriétaires. '+S.fiche.urgence};
+const askq=q=>{chat.push([q,1],[answer(q),0]);sej()};
+function sej(){$('chat').innerHTML=[['Bonjour, je suis l’assistant de Pauline et Pierre. Que cherchez-vous ?',0],...chat].map(([x,m])=>`<p class="${m?'me':''}" style="white-space:pre-line">${esc(x)}</p>`).join('');$('chat').scrollTop=1e6;
+ $('sugg').innerHTML=['Quel est le code Wi-Fi ?','Je ne trouve pas l’adresse','À quelle heure faut-il partir ?'].map(x=>'<button data-q="'+x+'">'+x+'</button>').join('');
+ $('bref').innerHTML=Object.keys(FI).map(k=>`<dt><b>${FI[k][0]}</b></dt><dd style="text-align:left">${esc(S.fiche[k])}</dd>`).join('')}
+let a=null,b=null,off=0,aoff=0,xl='fr',tab='demandes',sent=false,tm;
+const toast=t=>{$('toast').textContent=t;$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,4500)};
+const at=(d,all)=>S.res.find(r=>(all||r.ok)&&r.from<=d&&d<r.to);
+const haute=d=>{const m=+d.slice(5,7),j=+d.slice(8);return m==2||m==7||m==8||(m==12&&j>=19)||(m==1&&j<=3)};
+const prix=d=>haute(d)?S.prix.haute:[5,6].includes(dt(d).getDay())?S.prix.we:S.prix.base;
+const total=(x,y)=>{let t=0;for(let d=x;d<y;d=add(d,1))t+=prix(d);return t};
+const clash=(x,y,not)=>S.res.some(r=>r.ok&&r.id!==not&&r.from<y&&x<r.to);
+const first=()=>S.open>today?S.open:today;
+const month=(o,cell)=>{const n=dt(first()),f=new Date(n.getFullYear(),n.getMonth()+o,1),l=new Date(n.getFullYear(),n.getMonth()+o+1,0).getDate();
+ return '<div class="cal"><b>'+f.toLocaleDateString(loc(),{month:'long',year:'numeric'})+'</b>'+[1,2,3,4,5,6,7].map(x=>'<i>'+new Date(2027,1,x).toLocaleDateString(loc(),{weekday:'short'}).slice(0,2)+'</i>').join('')+'<i></i>'.repeat((f.getDay()+6)%7)+Array.from({length:l},(_,i)=>cell(iso(new Date(f.getFullYear(),f.getMonth(),i+1)),i+1)).join('')+'</div>'};
+
+function cal(){
+ $('hint').textContent=a&&!b?tr('dep'):tr('hint').replace('#',S.prix.min);
+ $('m-prev').disabled=off==0;
+ const c=(d,n)=>{const pick=a&&!b,dep=pick&&d>a&&!clash(a,d),no=d<first()||(at(d)&&!dep)||S.absent;
+  const k=d==a||d==b?'end':a&&b&&a<d&&d<b?'in-r':at(d)||d<first()?'off':'';
+  return `<button data-d="${d}" class="${k}" ${no?'disabled':''} aria-label="${fd(d)}${at(d)?', '+tr('occ'):', '+prix(d)+' €'}">${n}<span>${at(d)||d<first()?'&nbsp;':prix(d)+'€'}</span></button>`};
+ $('cals').innerHTML=month(off,c)+month(off+1,c)}
+function resume(){const R=$('resume');
+ if(S.absent)return R.innerHTML=tr('pause');
+ if(sent)return R.innerHTML=tr('parti')+'<p class="s">Maquette : pour voir la suite, ouvrez l’espace propriétaire.</p><button class="main" data-v="gestion">Ouvrir l’espace propriétaire</button><button id="again">'+tr('again')+'</button>';
+ if(!a||!b)return R.innerHTML='<h3>'+tr('sej')+'</h3><p>'+(a?fd(a)+'. '+tr('dep'):tr('clic'))+'</p>';
+ const n=nights(a,b),t=total(a,b);
+ if(n<S.prix.min)return R.innerHTML='<h3>'+tr('court')+'</h3><p>'+tr('hint').replace('#',S.prix.min)+'</p>';
+ R.innerHTML=`<h3>${fd(a)} → ${fd(b)}</h3><dl><dt>${n} ${tr('nuits')}</dt><dd>${eur(t)}</dd><dt>${tr('men')}</dt><dd>${eur(S.prix.menage)}</dd><dt class="t">Total</dt><dd class="t">${eur(t+S.prix.menage)}</dd></dl><small>${tr('taxe')}</small>
+ <form id="f" class="stack"><label>${tr('voy')}<select id="pers">${Array.from({length:S.prix.max},(_,i)=>`<option ${S.pers==i+1?'selected':''}>${i+1}</option>`).join('')}</select></label><label>${tr('nom')}<input id="nom" required autocomplete="name" value="${esc(S.nom)}"></label><label>E-mail<input id="mail" type="email" required autocomplete="email" value="${esc(S.mail)}"></label><label>Message<textarea id="msg" rows="2">${esc(S.msg)}</textarea></label>
+ <p class="s">Sur le vrai site, la page de paiement sécurisée Stripe s’ouvre ici. Dans la maquette, aucune carte n’est demandée.</p><button class="main">${tr('env')}</button></form>`}
+function site(){$('lang').value=S.lang;document.documentElement.lang=S.lang;for(const e of document.querySelectorAll('[data-i]'))e.textContent=tr(e.dataset.i);
+ $('ouv').textContent=S.open>today?tr('ouv')+' '+dt(S.open).toLocaleDateString(loc(),{month:'long',year:'numeric'}):'';
+ $('eq').innerHTML=tr('eq').map(x=>'<li>'+x+'</li>').join('');$('steps').innerHTML=tr('steps').map(x=>'<div><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div>').join('');$('aut').innerHTML=tr('aut').map(x=>'<dt><b>'+x[0]+'</b></dt><dd style="text-align:left">'+x[1]+'</dd>').join('');
+ for(const k of['titre','accroche','desc'])$('t-'+k).textContent=S.txt[S.lang][k];const h=S.photos[0];$('heroimg').src=h?h.src:'';$('heroimg').alt=h?h.c:'';
+ $('gal').innerHTML=S.photos.map(p=>`<figure><img src="${esc(p.src)}" alt="${esc(cap(p.c))}"><figcaption>${esc(cap(p.c))}</figcaption></figure>`).join('');cal();resume()}
+
+const V={
+ demandes(){const w=S.res.filter(r=>!r.ok),k=S.res.filter(r=>r.ok&&r.src=='site');
+  return '<div class="stack">'+(w.length?w.map(r=>{const c=clash(r.from,r.to,r.id),t=total(r.from,r.to)+S.prix.menage;return `<article class="panel req"><div class="row sp"><h3>${esc(r.name)}</h3><span class="tag">En attente de votre réponse</span></div><dl><dt>${fd(r.from)} au ${fd(r.to)}, ${nights(r.from,r.to)} nuits</dt><dd>${r.pers} pers.</dd><dt class="t">Montant du séjour</dt><dd class="t">${eur(t)}</dd></dl>${r.msg?'<p>« '+esc(r.msg)+' »</p>':''}<p style="color:${c?'var(--warn)':'inherit'}"><b>${c?'Dates déjà prises : ne pas accepter.':'Dates libres'}</b> <span class="s">Calendriers Airbnb et Booking relus à l’instant (simulation).</span></p><p class="s">Montant réservé sur la carte, pas encore débité. Si vous refusez ou ne répondez pas sous 48 heures, il est libéré.</p><div class="row"><button class="main" data-ok="${r.id}" ${c?'disabled':''}>Accepter et débiter</button><button data-no="${r.id}">Refuser</button></div></article>`}).join(''):'<div class="panel stack"><h3>Aucune demande en attente</h3><p>Envoyez-en une depuis le site voyageurs pour voir le parcours.</p><button data-v="site" style="justify-self:start">Ouvrir le site voyageurs</button></div>')+
+  k.map(r=>`<article class="panel req"><div class="row sp"><h3>${esc(r.name)}</h3><span class="tag">Acceptée</span></div><p>${fd(r.from)} au ${fd(r.to)}, ${r.pers} pers. Mail de confirmation envoyé.</p><div><b>${r.ca&&r.cb?'Dates bloquées partout':'Dernière étape : bloquez ces dates tout de suite'}</b><label class="k"><input type="checkbox" id="ca${r.id}" data-ck="${r.id},ca" ${r.ca?'checked':''}>C’est fait sur Airbnb</label><label class="k"><input type="checkbox" id="cb${r.id}" data-ck="${r.id},cb" ${r.cb?'checked':''}>C’est fait sur Booking</label><small>Airbnb et Booking reprennent aussi l’agenda du site tout seuls, mais parfois plusieurs heures après.</small></div></article>`).join('')+'</div>'},
+ calendrier(){const c=(d,n)=>{const r=at(d,1);return `<button class="d ${r?(r.ok?r.src:'attente'):''}" data-ad="${d}" ${d<today?'disabled':''} title="${r?esc(r.name):'Libre'}" aria-label="${fd(d)}, ${r?esc(r.name):'libre'}">${n}</button>`};
+  return `<div class="panel stack"><div class="row sp"><button data-am="-1" ${aoff==0?'disabled':''} aria-label="Mois précédent">←</button><p class="s">Touchez un jour libre pour le bloquer, un jour bloqué pour le libérer.</p><button data-am="1" aria-label="Mois suivant">→</button></div><div class="cals">${month(aoff,c)+month(aoff+1,c)}</div><div class="row lg"><span class="site">Site</span><span class="airbnb">Airbnb</span><span class="booking">Booking</span><span class="perso">Bloqué par vous</span><span class="attente">En attente</span></div></div>`},
+ photos(){return `<div class="stack"><div class="row sp"><p>La première photo est celle de l’accueil.</p><label class="row" style="display:flex">Ajouter des photos<input id="up" type="file" accept="image/*" multiple style="width:auto;max-width:100%"></label></div><div class="g3">${S.photos.map((p,i)=>`<div class="ph"><img src="${esc(p.src)}" alt="${esc(p.c)}"><input id="cap${i}" data-cap="${i}" value="${esc(p.c)}" aria-label="Légende"><div class="row"><button data-mv="${i},-1" ${i?'':'disabled'} aria-label="Avancer la photo">←</button><button data-mv="${i},1" ${i<S.photos.length-1?'':'disabled'} aria-label="Reculer la photo">→</button><button data-del="${i}" ${S.photos.length>1?'':'disabled'}>Retirer</button></div></div>`).join('')}</div></div>`},
+ tarifs(){const L={base:'Nuit en semaine (€)',we:'Nuit de week-end (€)',haute:'Nuit en haute saison (€)',menage:'Ménage (€)',min:'Nuits minimum',max:'Voyageurs maximum'};return `<div class="panel stack"><div class="g3">${Object.keys(L).map(k=>`<label>${L[k]}<input id="p-${k}" data-px="${k}" type="number" min="1" inputmode="numeric" value="${S.prix[k]}"></label>`).join('')}<label>Date d’ouverture<input id="open" type="date" value="${S.open}"></label></div><small>Haute saison dans la maquette : février, juillet, août et fêtes de fin d’année. Le site se met à jour dès la saisie.</small></div>`},
+ textes(){const x=S.txt[xl];return `<div class="panel stack"><label>Langue à modifier<select id="xl"><option value="fr" ${xl=='fr'?'selected':''}>Français</option><option value="de" ${xl=='de'?'selected':''}>Allemand</option><option value="en" ${xl=='en'?'selected':''}>Anglais</option></select></label><label>Titre de l’accueil<input id="x-titre" data-tx="titre" value="${esc(x.titre)}"></label><label>Phrase d’accroche<textarea id="x-accroche" data-tx="accroche" rows="2">${esc(x.accroche)}</textarea></label><label>Présentation du gîte<textarea id="x-desc" data-tx="desc" rows="5">${esc(x.desc)}</textarea></label><button class="main" data-v="site" style="justify-self:start">Voir le résultat</button></div>`},
+ fiche(){return `<div class="panel stack"><p>L’assistant répond aux voyageurs uniquement à partir de cette fiche.</p>${Object.keys(FI).map(k=>`<label>${FI[k][0]}<textarea id="fi-${k}" data-fi="${k}" rows="2">${esc(S.fiche[k])}</textarea></label>`).join('')}<button class="main" data-v="sejour" style="justify-self:start">Essayer l’assistant</button></div>`},
+ absence(){return `<div class="panel stack"><h3>Vous partez sans téléphone ?</h3><p>Mettez les demandes en pause : le site reste visible, mais personne ne peut réserver. Pensez à fermer aussi les dates sur Airbnb et Booking.</p><label class="k"><input type="checkbox" id="abs" ${S.absent?'checked':''}>Mettre les demandes du site en pause</label></div>`}};
+const T={demandes:'Demandes',calendrier:'Calendrier',photos:'Photos',tarifs:'Tarifs',textes:'Textes',fiche:'Fiche voyageur',absence:'Absence'};
+function adm(){const n=S.res.filter(r=>!r.ok).length;$('tabs').innerHTML=Object.keys(T).map(k=>`<button role="tab" data-t="${k}" aria-selected="${k==tab}">${T[k]}${k=='demandes'&&n?' ('+n+')':''}</button>`).join('');$('vue').innerHTML=V[tab]()}
+function show(v){view=v;for(const x of['site','sejour','gestion']){$(x).hidden=x!=v;$('v-'+x)?.setAttribute('aria-pressed',x==v)}({site,sejour:sej,gestion:adm})[v]?.();where()}
+const go=v=>{if(v=='site')sent=false;show(v);history.replaceState(null,'','#'+(v=='site'?'top':v));scrollTo(0,0)};
+
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const D=t.dataset,by=i=>S.res.find(r=>r.id==i);
+ if(D.v)return go(D.v);if(D.q)return askq(D.q);
+ if(D.d){const d=D.d;sent=false;if(!a||b||d<=a){a=d;b=null}else b=d;cal();resume();return}
+ if(t.id=='m-prev'||t.id=='m-next'){off=Math.max(0,off+(t.id=='m-next'?1:-1));return cal()}
+ if(t.id=='g-prev'||t.id=='g-next')return $('gal').scrollBy({left:(t.id=='g-next'?1:-1)*$('gal').firstElementChild.offsetWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+ if(t.id=='again'){sent=false;return resume()}
+ if(t.id=='reset'){S=init();chat=[];a=b=null;sent=false;save();adm();return toast('La démo est revenue à son état de départ.')}
+ if(D.t){tab=D.t;return adm()}
+ if(D.ok){by(D.ok).ok=1;toast('Demande acceptée : les dates sont bloquées sur le site.')}
+ else if(D.no){S.res=S.res.filter(r=>r.id!=D.no);toast('Demande refusée : rien n’est débité.')}
+ else if(D.am)aoff=Math.max(0,aoff+ +D.am);
+ else if(D.ad){const r=at(D.ad,1);if(!r)S.res.push({id:Date.now(),from:D.ad,to:add(D.ad,1),src:'perso',name:'Bloqué par vous',ok:1});else if(r.src=='perso')S.res=S.res.filter(x=>x!==r);else return toast((r.ok?SRC[r.src]:'Demande en attente')+' : '+r.name+', '+fd(r.from)+' au '+fd(r.to))}
+ else if(D.mv){const[i,k]=D.mv.split(',').map(Number),x=S.photos.splice(i,1)[0];S.photos.splice(i+k,0,x)}
+ else if(D.del){S.photos.splice(+D.del,1);toast('Photo retirée du site.')}
+ else return;save();adm()});
+document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id=='ask'){const q=$('q').value.trim();$('q').value='';if(q)askq(q);return}
+ if(!a||!b||clash(a,b))return toast('Ces dates viennent d’être prises.');
+ S.res.push({id:Date.now(),from:a,to:b,src:'site',name:S.nom,pers:S.pers,msg:S.msg,ok:0});a=b=null;S.msg='';sent=true;tab='demandes';save();cal();resume()});
+document.addEventListener('input',e=>{const t=e.target,D=t.dataset;
+ if(['nom','mail','msg'].includes(t.id))S[t.id]=t.value;else if(t.id=='pers')S.pers=+t.value;
+ else if(D.px){if(+t.value>0)S.prix[D.px]=Math.round(+t.value)}else if(D.tx)S.txt[xl][D.tx]=t.value;else if(D.fi)S.fiche[D.fi]=t.value;else if(t.id=='xl'){xl=t.value;adm()}else if(t.id=='lang'){S.lang=t.value;site()}else if(t.id=='open'){if(t.value){S.open=t.value;off=aoff=0;a=b=null}}else if(D.cap)S.photos[+D.cap].c=t.value;
+ else if(D.ck){const[i,k]=D.ck.split(',');S.res.find(r=>r.id==i)[k]=t.checked;adm()}
+ else if(t.id=='abs'){S.absent=t.checked;a=b=null;toast(t.checked?'Demandes en pause sur le site.':'Les demandes sont rouvertes.')}else return;save()});
+document.addEventListener('change',async e=>{if(e.target.id!='up')return;for(const f of e.target.files){try{const m=await createImageBitmap(f),k=Math.min(1,1200/m.width),c=document.createElement('canvas');c.width=m.width*k;c.height=m.height*k;c.getContext('2d').drawImage(m,0,0,c.width,c.height);S.photos.push({src:c.toDataURL('image/jpeg',.75),c:'Nouvelle photo'})}catch{toast('Cette image n’a pas pu être lue. Essayez en JPEG.')}}save();adm()});
+$('gal').addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();$(e.key=='ArrowRight'?'g-next':'g-prev').click()}});
+// remarques
+const RK='coudriers-remarques';let N={l:[],d:''};try{N=JSON.parse(localStorage.getItem(RK))||N}catch{}
+const W={site:['Accueil','Présentation du gîte','Photos','Calendrier et réservation','Comment ça marche','Pauline et Pierre','Autour du gîte','Contact'],sejour:['Assistant','Séjour en bref'],gestion:Object.values(T)};
+const LN={site:'Site',sejour:'Page du voyageur',gestion:'Espace propriétaire'};
+function where(){const o=W[view].map(x=>LN[view]+' : '+x).concat('Général');$('rwhere').innerHTML=o.map(x=>'<option>'+x+'</option>').join('');if(view=='gestion')$('rwhere').value=LN.gestion+' : '+T[tab];
+ if(view=='site'){const s=['hero','gite','photos','reserver','steps','hotes','autour','contact'];let k=0;s.forEach((id,i)=>{if($(id).getBoundingClientRect().top<innerHeight*.5)k=i});$('rwhere').selectedIndex=k}}
+const rsave=()=>{try{localStorage.setItem(RK,JSON.stringify(N))}catch{}};
+function rem(){$('rbtn').textContent='Remarques'+(N.l.length?' ('+N.l.length+')':'');$('rlist').innerHTML=N.l.map((r,i)=>`<li><b>${esc(r[0])}</b><br>${esc(r[1])} <button data-rd="${i}">Retirer</button></li>`).join('');$('rcopy').disabled=!N.l.length;$('rall').value='Remarques sur la maquette Les Coudriers\n\n'+N.l.map((r,i)=>(i+1)+'. ['+r[0]+'] '+r[1]).join('\n')}
+$('rtxt').value=N.d;$('rtxt').addEventListener('input',e=>{N.d=e.target.value;rsave()});
+$('rbtn').onclick=()=>{const h=$('rem').hidden=!$('rem').hidden;$('rbtn').setAttribute('aria-expanded',!h);if(!h)where()};
+$('radd').onclick=()=>{const x=$('rtxt').value.trim();if(!x)return $('rtxt').focus();N.l.push([$('rwhere').value,x]);N.d=$('rtxt').value='';rsave();rem()};
+$('rlist').onclick=e=>{const i=e.target.dataset.rd;if(i!=null){N.l.splice(+i,1);rsave();rem()}};
+$('rcopy').onclick=async()=>{try{await navigator.clipboard.writeText($('rall').value);toast('Remarques copiées : collez-les dans un message.')}catch{$('rall').hidden=false;$('rall').select();toast('Copiez le texte affiché, puis collez-le dans un message.')}};
+rem();
+const hv=()=>['gestion','sejour'].find(x=>location.hash=='#'+x)||'site';
+addEventListener('hashchange',()=>{if(hv()!=view)show(hv())});show(hv());
+}
+</script></body></html>
